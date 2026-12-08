@@ -31,7 +31,7 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:Arial,Helvetic
 .eyebrow{margin-bottom:5px;color:#929bad;font-size:10px;font-weight:700;letter-spacing:1.3px}
 .topbar h1{margin:0;font-size:26px;font-weight:800}
 .topbar-meta{gap:16px;color:#7e899d;font-size:12px}
-.avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e8edff;color:var(--blue);font-weight:800}
+.avatar{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#e8edff;color:var(--blue);font-weight:800}
 .welcome-row{margin-bottom:23px}
 .welcome-row h2{margin:0 0 5px;font-size:18px;font-weight:800}
 .welcome-row p,.panel-heading p{margin:0;color:var(--muted);font-size:12px}

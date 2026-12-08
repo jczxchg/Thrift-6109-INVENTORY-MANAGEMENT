@@ -106,7 +106,7 @@ $recentProducts = $conn->query("
 
             <div class="topbar-meta">
                 <span id="currentDate" class="fw-bold"></span>
-                <div class="avatar">A</div>
+                <div class="avatar">Admin</div>
             </div>
         </div>
         <div class="daily-verse">
